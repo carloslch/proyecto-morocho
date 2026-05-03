@@ -1,0 +1,210 @@
+/* Variables de diseño */
+:root {
+    --primary: #1a1a1a;
+    --accent: #D35400; /* Naranja Sabor Venezolano */
+    --light: #f4f4f4;
+    --white: #ffffff;
+}
+
+/* Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--light);
+    color: var(--primary);
+    line-height: 1.6;
+}
+
+/* Header & Navegación */
+header {
+    background: var(--primary);
+    color: var(--white);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span { color: var(--accent); }
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav a:hover { color: var(--accent); }
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--white);
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 { font-size: 3rem; margin-bottom: 15px; }
+.hero p { font-size: 1.1rem; max-width: 800px; margin-bottom: 10px; }
+
+/* Secciones generales */
+.recipes-section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.section-title {
+    margin-bottom: 50px;
+    font-size: 2rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    width: 50px;
+    height: 3px;
+    background: var(--accent);
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Cuadrícula de Recetas */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.recipe-card {
+    background: var(--white);
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.recipe-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.recipe-icon {
+    width: 80px;
+    height: 80px;
+    background: #eee;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+}
+
+.recipe-card h3 {
+    margin-bottom: 10px;
+    color: var(--primary);
+    font-size: 1.5rem;
+}
+
+.recipe-card p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Botón desplegable Ver Receta */
+details {
+    width: 100%;
+    text-align: left;
+}
+
+summary.btn-receta {
+    background-color: var(--accent);
+    color: var(--white);
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    text-align: center;
+    list-style: none;
+    transition: 0.3s;
+    display: block;
+}
+
+summary.btn-receta::-webkit-details-marker { display: none; }
+summary.btn-receta:hover { background-color: var(--primary); }
+
+details ul, details ol {
+    margin-left: 20px;
+    margin-top: 15px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #444;
+}
+
+/* Información de Contacto */
+.contact-info {
+    background: var(--white);
+    max-width: 600px;
+    margin: 0 auto 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    text-align: left;
+    list-style: none;
+}
+
+.contact-info li {
+    margin: 15px 0;
+    font-size: 1.1rem;
+}
+        
+.contact-info li strong { color: var(--accent); }
+
+/* Footer */
+footer {
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* Media Queries para Móviles */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    nav { display: none; }
+}
