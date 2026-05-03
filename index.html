@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Venezolano | Landing Page</title>
+    <!-- Importación de la fuente Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Vinculación con el archivo CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navegación Sticky -->
+    <header>
+        <div class="logo">SABOR<span>VENEZOLANO</span></div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#historia">Gastronomía</a>
+            <a href="#recetas">Recetas</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Sección Hero (¿Quiénes Somos?) -->
+    <section class="hero" id="inicio">
+        <h1>El Calor de Nuestra Cocina</h1>
+        <p>Somos un equipo de apasionados por la cultura y la gastronomía de nuestra tierra. Nuestra misión es compartir con el mundo entero recetas prácticas, caseras y llenas de tradición.</p>
+        <p>Te enseñamos el paso a paso de los platos más emblemáticos para que sientas la magia en tu mesa.</p>
+    </section>
+
+    <!-- NUEVA SECCIÓN: Más información antes de las recetas -->
+    <section class="recipes-section" id="historia" style="background-color: var(--white); padding-bottom: 40px;">
+        <h2 class="section-title">La Riqueza de Nuestra Gastronomía</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center; color: #555; font-size: 1.1rem;">
+            <p style="margin-bottom: 15px;">
+                La cocina venezolana es un hermoso crisol de culturas, un reflejo directo de nuestra historia donde convergen las influencias indígenas, europeas y africanas. Cada región de nuestro país aporta ingredientes únicos que, al mezclarse, crean una explosión de sabores inconfundible.
+            </p>
+            <p>
+                Desde el maíz, pilar fundamental de nuestra alimentación, hasta el ají dulce que le da ese toque mágico a nuestros guisos; nuestra comida es un abrazo cálido que nos transporta al hogar. A continuación, te presentamos el paso a paso de las recetas que no pueden faltar en tu mesa.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sección de Recetas -->
+    <section class="recipes-section" id="recetas">
+        <h2 class="section-title">Nuestras Recetas Estrella</h2>
+        
+        <div class="grid">
+            
+            <!-- Plato 1 -->
+            <div class="recipe-card">
+                <div class="recipe-icon">🫓</div>
+                <h3>La Arepa</h3>
+                <p>El pan de cada día, perfecta a cualquier hora.</p>
+                <details>
+                    <summary class="btn-receta">Ver receta paso a paso</summary>
+                    <ul>
+                        <li>Harina de maíz precocida</li>
+                        <li>Agua y una pizca de sal</li>
+                    </ul>
+                    <ol>
+                        <li>Mezcla el agua con la sal en un bol.</li>
+                        <li>Añade la harina poco a poco y amasa hasta que quede suave.</li>
+                        <li>Forma discos y cocínalos en un budare o sartén por ambos lados.</li>
+                    </ol>
+                </details>
+            </div>
+
+            <!-- Plato 2 -->
+            <div class="recipe-card">
+                <div class="recipe-icon">🥟</div>
+                <h3>Empanadas</h3>
+                <p>Crujientes, doradas y llenas de sabor.</p>
+                <details>
+                    <summary class="btn-receta">Ver receta paso a paso</summary>
+                    <ul>
+                        <li>Masa de maíz (con un toque de azúcar)</li>
+                        <li>Relleno a gusto (queso, carne mechada)</li>
+                        <li>Abundante aceite para freír</li>
+                    </ul>
+                    <ol>
+                        <li>Extiende una bolita de masa sobre un plástico.</li>
+                        <li>Coloca el relleno en el centro.</li>
+                        <li>Dobla por la mitad formando una media luna, sella los bordes y fríe.</li>
+                    </ol>
+                </details>
+            </div>
+
+            <!-- Plato 3 -->
+            <div class="recipe-card">
+                <div class="recipe-icon">🫔</div>
+                <h3>La Hallaca</h3>
+                <p>La reina indiscutible de nuestras navidades.</p>
+                <details>
+                    <summary class="btn-receta">Ver receta paso a paso</summary>
+                    <ul>
+                        <li>Masa coloreada con onoto</li>
+                        <li>Guiso tradicional (res, cerdo, gallina)</li>
+                        <li>Hojas de plátano y pabilo</li>
+                    </ul>
+                    <ol>
+                        <li>Extiende la masa finamente sobre la hoja de plátano engrasada.</li>
+                        <li>Agrega el guiso, aceitunas, pasas, y alcaparras.</li>
+                        <li>Envuelve, amarra bien cruzado con pabilo y hierve por un par de horas.</li>
+                    </ol>
+                </details>
+            </div>
+
+            <!-- Plato 4 (Nuevo) -->
+            <div class="recipe-card">
+                <!-- Sustituye el icono en la tarjeta del Pabellón Criollo en index.html -->
+<div class="recipe-icon">
+    <svg width="70" height="70" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <!-- Plato -->
+        <circle cx="50" cy="50" r="45" fill="#f0f0f0" stroke="#ccc" stroke-width="1"/>
+        
+        <!-- Caraotas (Derecha) -->
+        <path d="M50 50 L85 30 A35 35 0 0 1 85 70 Z" fill="#2b2b2b"/>
+        
+        <!-- Carne Mechada (Arriba) -->
+        <path d="M50 50 L25 25 A35 35 0 0 1 85 30 Z" fill="#7d4323"/>
+        
+        <!-- Tajadas (Izquierda) -->
+        <path d="M15 45 Q15 25 35 40" stroke="#f5c441" stroke-width="8" stroke-linecap="round" fill="none"/>
+        <path d="M15 65 Q15 45 35 60" stroke="#f5c441" stroke-width="8" stroke-linecap="round" fill="none"/>
+        
+        <!-- Arroz (Centro) -->
+        <circle cx="53" cy="50" r="18" fill="white" stroke="#eee" stroke-width="1"/>
+        
+        <!-- Aguacate (Encima del arroz) -->
+        <path d="M55 45 Q65 45 60 60 Q50 60 55 45" fill="#c9d443"/>
+    </svg>
+</div>
+                <h3>Pabellón Criollo</h3>
+                <p>Nuestro plato nacional lleno de colores y contrastes.</p>
+                <details>
+                    <summary class="btn-receta">Ver receta paso a paso</summary>
+                    <ul>
+                        <li>Carne mechada bien sazonada</li>
+                        <li>Caraotas negras y arroz blanco</li>
+                        <li>Tajadas de plátano maduro</li>
+                    </ul>
+                    <ol>
+                        <li>Cocina y guisa las caraotas con un sofrito de cebolla, ajo y ají dulce.</li>
+                        <li>Hierve la carne, desméchala y guísala con tomate y aliños.</li>
+                        <li>Sirve todo junto con arroz blanco y fríe las tajadas justo antes de comer.</li>
+                    </ol>
+                </details>
+            </div>
+
+            <!-- Plato 5 (Nuevo) -->
+            <div class="recipe-card">
+                <div class="recipe-icon">🥞</div>
+                <h3>Cachapa con Queso</h3>
+                <p>El dulzor del maíz tierno con el toque salado del queso.</p>
+                <details>
+                    <summary class="btn-receta">Ver receta paso a paso</summary>
+                    <ul>
+                        <li>Maíz tierno desgranado</li>
+                        <li>Azúcar, sal y un poco de leche</li>
+                        <li>Queso de mano o telita</li>
+                    </ul>
+                    <ol>
+                        <li>Licúa el maíz con la leche, el azúcar y la sal hasta hacer una mezcla espesa.</li>
+                        <li>Vierte porciones en un budare caliente con un poco de mantequilla.</li>
+                        <li>Cuando dore, voltea, coloca abundante queso y dobla por la mitad.</li>
+                    </ol>
+                </details>
+            </div>
+
+            <!-- Plato 6 (Nuevo) -->
+            <div class="recipe-card">
+                <div class="recipe-icon">🥖</div>
+                <h3>Tequeños</h3>
+                <p>El rey de las fiestas, nadie se resiste a un buen tequeño.</p>
+                <details>
+                    <summary class="btn-receta">Ver receta paso a paso</summary>
+                    <ul>
+                        <li>Harina de trigo, mantequilla y huevo (masa)</li>
+                        <li>Queso blanco semiduro cortado en bastones</li>
+                        <li>Abundante aceite para freír</li>
+                    </ul>
+                    <ol>
+                        <li>Amasa la harina, mantequilla, huevo, agua y sal hasta lograr una masa elástica.</li>
+                        <li>Estira la masa con un rodillo y córtala en tiras largas.</li>
+                        <li>Envuelve cada bastón de queso con la tira de masa asegurando los bordes y fríe.</li>
+                    </ol>
+                </details>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section class="recipes-section" id="contacto" style="padding-top: 0;">
+        <h2 class="section-title">¡Contáctanos!</h2>
+        <ul class="contact-info">
+            <li><strong>Email:</strong> hola@saborvenezolano.com</li>
+            <li><strong>Teléfono:</strong> +58 412-0000000</li>
+            <li><strong>Ubicación:</strong> Valencia, Carabobo, Venezuela</li>
+        </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sabor Venezolano. Todos los derechos reservados.</p>
+        <p style="font-size: 0.8rem; margin-top: 10px; color: #888;">Hecho con ❤️ en Valencia</p>
+    </footer>
+
+</body>
+</html>
